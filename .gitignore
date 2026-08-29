@@ -16,6 +16,7 @@ visual-system/dist/
 
 # Raw crawled data is intentionally kept local
 海自数据采集/
+paper_experiments/data/
 
 # Generated analysis artifacts are reproducible and mostly too large for GitHub
 outputs/**

@@ -1,0 +1,25 @@
+{
+  "sample_count": 1505,
+  "core_edge_count": 335,
+  "candidate_methods": [
+    "equal_early_fusion",
+    "single_0",
+    "single_1",
+    "single_2",
+    "reliability_early_fusion",
+    "reliability_partition_ensemble",
+    "cgsf_0.50_0.25",
+    "cgsf_0.50_0.50",
+    "cgsf_0.50_1.00",
+    "cgsf_0.70_0.25",
+    "cgsf_0.70_0.50",
+    "cgsf_0.70_1.00"
+  ],
+  "best_method_by_k": {
+    "2": "reliability_early_fusion",
+    "3": "single_2"
+  },
+  "ranking_note": "综合分仅用于首轮可行性筛选，正式论文需补充公开数据集与参数敏感性实验。",
+  "training_uses_core_network": false,
+  "core_network_role": "仅作为外部同群性验证，不参与聚类训练或方法选择变量构造。"
+}
