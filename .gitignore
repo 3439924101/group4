@@ -1,0 +1,41 @@
+# Python environments and caches
+.venv*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Codex/runtime artifacts
+.codex_deps/
+.codex_artifact/
+_render_docx_review/
+
+# JavaScript dependencies and frontend build output
+node_modules/
+visual-system/dist/
+
+# Raw crawled data is intentionally kept local
+海自数据采集/
+
+# Generated analysis artifacts are reproducible and mostly too large for GitHub
+outputs/**
+!outputs/project_practice_report/
+outputs/project_practice_report/**
+!outputs/project_practice_report/海南民族文化旅游社交网络分析系统_项目实践报告_正式版.docx
+
+# Local inspection and render files
+*.inspect.ndjson
+*.log
+*.tmp
+~$*
+
+# Reference documents kept outside the distributable project
+/基于深度对比学习的文本聚类_胥桂仙.pdf
+/研究生培养“项目制”教改项目指南模板-胥桂仙.docx
+
+# Editor and operating-system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
